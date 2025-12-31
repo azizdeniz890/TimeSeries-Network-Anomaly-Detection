@@ -1,3 +1,35 @@
+<p align="center">
+
+  <img src="https://img.shields.io/badge/Python-3.8%2B-blue"/>
+  <img src="https://img.shields.io/badge/NumPy-Used-lightblue"/>
+  <img src="https://img.shields.io/badge/Pandas-Used-purple"/>
+  <img src="https://img.shields.io/badge/scikit--learn-Used-orange"/>
+
+  <br/>
+
+  <img src="https://img.shields.io/badge/TensorFlow-Keras-orange"/>
+  <img src="https://img.shields.io/badge/LSTM-Time%20Series-red"/>
+  <img src="https://img.shields.io/badge/Deep%20Learning-Sequence%20Modeling-critical"/>
+
+  <br/>
+
+  <img src="https://img.shields.io/badge/Statsmodels-SARIMAX-green"/>
+  <img src="https://img.shields.io/badge/Seasonality-Daily%20(24h)-brightgreen"/>
+  <img src="https://img.shields.io/badge/Decomposition-Additive-yellow"/>
+
+  <br/>
+
+  <img src="https://img.shields.io/badge/Task-Time%20Series%20Anomaly%20Detection-purple"/>
+  <img src="https://img.shields.io/badge/Approach-Forecast--Based-blueviolet"/>
+  <img src="https://img.shields.io/badge/Data-Real--World%20Network%20Traffic-informational"/>
+
+  <br/>
+
+  <img src="https://img.shields.io/badge/Dataset-CESNET--TimeSeries24-black"/>
+  <img src="https://img.shields.io/badge/Status-Academic%20Research-orange"/>
+
+</p>
+
 # TimeSeries Network Anomaly Detection (CESNET-TimeSeries24)
 
 ## Overview
